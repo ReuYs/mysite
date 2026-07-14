@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社 田所ボディワークス | 車体製造でがんばりますねぇ</title>
+<meta name="description" content="田所ボディワークスは、車体製造一筋でがんばる町工場発メーカーです。安全第一、社員一丸となってものづくりに取り組んでいます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<a href="#main" class="skip-link">本文へスキップ</a>
+
+<!-- ===== ヘッダー ===== -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__mark">田</span>
+      <span class="logo__text">田所ボディワークス</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="メインナビゲーション">
+      <ul class="nav__list">
+        <li><a href="index.html" data-page="home">ホーム</a></li>
+        <li><a href="about.html" data-page="about">会社概要</a></li>
+        <li><a href="index.html#service">事業内容</a></li>
+        <li><a href="news.html" data-page="news">お知らせ</a></li>
+        <li><a href="index.html#faq">よくある質問</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+
+    <a href="index.html#contact" class="btn btn--cta header__cta">お問い合わせ</a>
+
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== メインビジュアル ===== -->
+  <section class="hero" id="top">
+    <div class="hero__spark" aria-hidden="true">
+      <span class="spark spark--1"></span>
+      <span class="spark spark--2"></span>
+      <span class="spark spark--3"></span>
+    </div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow">CAR BODY MANUFACTURING SINCE 一生懸命</p>
+      <h1 class="hero__title">
+        今日も明日も、<br>
+        <span class="hero__title--accent">がんばりますねぇ。</span>
+      </h1>
+      <p class="hero__lead">
+        小さいころ夢見てた車のカタチを、鉄と汗でもう一度。<br>
+        田所ボディワークスは、車体製造ひとすじの町工場発メーカーです。
+      </p>
+      <div class="hero__actions">
+        <a href="#service" class="btn btn--primary">事業内容を見る</a>
+        <a href="#contact" class="btn btn--outline">お問い合わせ</a>
+      </div>
+    </div>
+    <div class="hero__meter" aria-hidden="true">
+      <div class="meter">
+        <div class="meter__label">がんばり度</div>
+        <div class="meter__track">
+          <div class="meter__fill" id="meterFill"></div>
+        </div>
+        <div class="meter__value" id="meterValue">0%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 企業理念 ===== -->
+  <section class="philosophy" id="philosophy">
+    <div class="section__inner">
+      <p class="section__eyebrow">PHILOSOPHY</p>
+      <h2 class="section__title">誰でも、がんばれば、いつか報われる。</h2>
+      <p class="philosophy__text">
+        どんな貧富の差があろうとも、「がんばりますねぇ」の心は誰も見捨てません。<br>
+        すべては、努力したいと思う気持ちひとつで変わっていく。<br>
+        私たちはそう信じて、一台一台の車体を作り続けています。
+      </p>
+      <div class="philosophy__grid">
+        <div class="philosophy__card">
+          <span class="philosophy__num">01</span>
+          <h3>誰も見捨てない</h3>
+          <p>立場や状況に関わらず、社員一人ひとりの「がんばりたい」を大切にします。</p>
+        </div>
+        <div class="philosophy__card">
+          <span class="philosophy__num">02</span>
+          <h3>努力は裏切らない</h3>
+          <p>結果よりもまず、がんばる姿勢。それがものづくりの土台になると考えています。</p>
+        </div>
+        <div class="philosophy__card">
+          <span class="philosophy__num">03</span>
+          <h3>夢見た車を、形に</h3>
+          <p>子供の頃に憧れたシルエットを、安全性と技術で現実の一台へ。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== サービス紹介 ===== -->
+  <section class="service" id="service">
+    <div class="section__inner">
+      <p class="section__eyebrow">SERVICE</p>
+      <h2 class="section__title">事業内容</h2>
+      <div class="service__grid">
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🔩</div>
+          <h3 class="card__title">車体設計・製造</h3>
+          <p class="card__text">構想段階から量産まで、一貫した体制で車体をがんばって作ります。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🛠️</div>
+          <h3 class="card__title">板金・溶接加工</h3>
+          <p class="card__text">熟練の職人が、一枚一枚の鋼板に魂を込めて仕上げます。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🎨</div>
+          <h3 class="card__title">塗装・仕上げ</h3>
+          <p class="card__text">夢見た車の色を再現するため、塗装にも一切妥協しません。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🧪</div>
+          <h3 class="card__title">安全性テスト</h3>
+          <p class="card__text">社員第一・お客様第一。何度でも納得いくまで検証します。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🔧</div>
+          <h3 class="card__title">メンテナンス対応</h3>
+          <p class="card__text">納車後も末永く、がんばるあなたの相棒を支え続けます。</p>
+        </article>
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">💡</div>
+          <h3 class="card__title">最新技術の導入</h3>
+          <p class="card__text">流行りの技術も柔軟に取り入れ、常にアップデートしていきます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 会社の強み ===== -->
+  <section class="strength" id="strength">
+    <div class="section__inner">
+      <p class="section__eyebrow">STRENGTH</p>
+      <h2 class="section__title">会社の強み</h2>
+      <div class="strength__grid">
+        <div class="strength__item">
+          <h3>どんな壁も、一人のせいにしない</h3>
+          <p>問題が起きたときは個人を責めず、チーム全体でがんばって解決します。</p>
+        </div>
+        <div class="strength__item">
+          <h3>社員安全第一の福利厚生</h3>
+          <p>他社に負けない体制づくりを目指し、必要なところは柔軟に改善していきます。</p>
+        </div>
+        <div class="strength__item">
+          <h3>最新技術と流行りを両立</h3>
+          <p>伝統的なものづくりの姿勢を守りながら、新しい技術も積極的に取り入れます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 社員の声 ===== -->
+  <section class="voice" id="voice">
+    <div class="section__inner">
+      <p class="section__eyebrow">VOICE</p>
+      <h2 class="section__title">社員の声</h2>
+      <div class="voice__grid">
+        <blockquote class="voice__card">
+          <p>「壁にぶつかっても、誰かのせいにしない社風のおかげでがんばり続けられます。」</p>
+          <cite>車体製造課 / 入社5年目</cite>
+        </blockquote>
+        <blockquote class="voice__card">
+          <p>「安全第一の姿勢が徹底されていて、毎日安心して作業できています。」</p>
+          <cite>品質管理課 / 入社3年目</cite>
+        </blockquote>
+        <blockquote class="voice__card">
+          <p>「新しい技術もどんどん取り入れてくれるので、飽きずにがんばれます。」</p>
+          <cite>設計開発課 / 入社8年目</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="section__inner section__inner--narrow">
+      <p class="section__eyebrow">FAQ</p>
+      <h2 class="section__title">よくある質問</h2>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>未経験でも入社できますか?</summary>
+          <p>はい、大丈夫です。がんばりたい気持ちがあれば、経験の有無は問いません。</p>
+        </details>
+        <details class="faq__item">
+          <summary>どんな車を作っているのですか?</summary>
+          <p>子供の頃に憧れたような、夢のあるフォルムの車体を中心に手がけています。</p>
+        </details>
+        <details class="faq__item">
+          <summary>福利厚生について教えてください。</summary>
+          <p>社員の安全を第一に考えた制度を用意しており、随時見直し・改善を行っています。</p>
+        </details>
+        <details class="faq__item">
+          <summary>見学や工場訪問はできますか?</summary>
+          <p>お問い合わせフォームよりご相談ください。日程を調整のうえご案内します。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== お問い合わせ ===== -->
+  <section class="contact" id="contact">
+    <div class="section__inner section__inner--narrow">
+      <p class="section__eyebrow">CONTACT</p>
+      <h2 class="section__title">お問い合わせ</h2>
+      <p class="contact__lead">ご質問・お見積り・採用に関するお問い合わせは、以下のフォームよりお願いいたします。</p>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__row">
+          <label for="name">お名前 <span class="required">必須</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="form__row">
+          <label for="email">メールアドレス <span class="required">必須</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="form__row">
+          <label for="subject">件名</label>
+          <input type="text" id="subject" name="subject" autocomplete="off">
+        </div>
+        <div class="form__row">
+          <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary form__submit">がんばって送信する</button>
+        <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="logo__mark">田</span>
+      <span class="logo__text">田所ボディワークス</span>
+    </div>
+    <nav class="footer__nav" aria-label="フッターナビゲーション">
+      <a href="index.html">ホーム</a>
+      <a href="about.html">会社概要</a>
+      <a href="index.html#service">事業内容</a>
+      <a href="news.html">お知らせ</a>
+      <a href="index.html#faq">よくある質問</a>
+      <a href="index.html#contact">お問い合わせ</a>
+    </nav>
+    <p class="footer__copy">© 2026 Tadokoro Bodyworks Co., Ltd. がんばりますねぇ。</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
